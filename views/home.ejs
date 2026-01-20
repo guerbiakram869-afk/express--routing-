@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <div class="container">
+        <section class="hero">
+            <h1>Welcome to Our Company</h1>
+            <p class="subtitle">Your trusted partner for innovative solutions</p>
+        </section>
+
+        <section class="content">
+            <div class="card">
+                <h2>About Us</h2>
+                <p>We are a leading company dedicated to providing exceptional services to our clients. With years of experience in the industry, we pride ourselves on delivering quality and excellence in everything we do.</p>
+            </div>
+
+            <div class="card">
+                <h2>Why Choose Us?</h2>
+                <ul>
+                    <li>Professional and experienced team</li>
+                    <li>Customer-focused approach</li>
+                    <li>Innovative solutions</li>
+                    <li>Competitive pricing</li>
+                    <li>24/7 support during working hours</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Our Mission</h2>
+                <p>To deliver outstanding services that exceed our clients' expectations while maintaining the highest standards of professionalism and integrity.</p>
+            </div>
+        </section>
+    </div>
+
+    <%- include('partials/footer') %>
+</body>
+</html>

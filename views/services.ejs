@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    
+    <div class="container">
+        <section class="hero">
+            <h1>Our Services</h1>
+            <p class="subtitle">Comprehensive solutions tailored to your needs</p>
+        </section>
+
+        <section class="content">
+            <div class="service-card">
+                <h2>🚀 Web Development</h2>
+                <p>Custom web applications built with modern technologies. We create responsive, scalable, and user-friendly websites that drive results.</p>
+                <ul>
+                    <li>Frontend Development (React, Vue, Angular)</li>
+                    <li>Backend Development (Node.js, Python, Java)</li>
+                    <li>Full-stack Solutions</li>
+                    <li>E-commerce Platforms</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h2>📱 Mobile Development</h2>
+                <p>Native and cross-platform mobile applications for iOS and Android. Reach your audience wherever they are.</p>
+                <ul>
+                    <li>iOS App Development</li>
+                    <li>Android App Development</li>
+                    <li>React Native & Flutter</li>
+                    <li>Mobile UI/UX Design</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h2>☁️ Cloud Solutions</h2>
+                <p>Secure and scalable cloud infrastructure to power your business. We help you migrate, optimize, and manage your cloud resources.</p>
+                <ul>
+                    <li>AWS, Azure, Google Cloud</li>
+                    <li>Cloud Migration</li>
+                    <li>DevOps & CI/CD</li>
+                    <li>Cloud Security</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h2>💼 Consulting Services</h2>
+                <p>Expert guidance to help you make informed technology decisions. Our consultants bring years of industry experience.</p>
+                <ul>
+                    <li>Technology Strategy</li>
+                    <li>Digital Transformation</li>
+                    <li>Architecture Design</li>
+                    <li>Performance Optimization</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <%- include('partials/footer') %>
+</body>
+</html>
